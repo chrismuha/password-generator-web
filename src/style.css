@@ -111,7 +111,7 @@ button {
 
 .hero-heading h1 {
   margin: 0;
-  font-size: var(--hero-title-size, 2rem);
+  font-size: var(--hero-title-size, 24pt);
   letter-spacing: -0.05em;
   white-space: nowrap;
 }
@@ -132,11 +132,11 @@ button {
 }
 
 .toolbar-button .bi {
-  font-size: 1rem;
+  font-size: 12pt;
 }
 
 .toolbar-count {
-  font-size: 0.8rem;
+  font-size: 9.6pt;
   font-weight: 700;
 }
 
@@ -150,7 +150,7 @@ button {
 .generator-picker legend {
   margin-bottom: 8px;
   padding: 0;
-  font-size: 0.98rem;
+  font-size: 11.76pt;
   font-weight: 600;
 }
 
@@ -173,7 +173,7 @@ button {
   align-items: center;
   padding: 14px 16px 10px;
   color: #ededee;
-  font-size: clamp(1.2rem, 2.1vw, 1.8rem);
+  font-size: clamp(14.4pt, 2.1vw, 21.6pt);
   letter-spacing: 0.01em;
   font-family: "SF Mono", "Menlo", monospace;
   word-break: break-word;
@@ -226,7 +226,7 @@ button {
   padding: 0;
   color: #d6d6d8;
   text-align: right;
-  font-size: 0.82rem;
+  font-size: 9.84pt;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: lowercase;
@@ -239,7 +239,7 @@ button {
   background: transparent;
   border-top: 1px solid #4a4a4a;
   color: #ff3b30;
-  font-size: 1rem;
+  font-size: 12pt;
   cursor: pointer;
 }
 
@@ -258,7 +258,7 @@ button {
 
 .result-action.copy-action.is-copied {
   color: #30d158;
-  font-size: 1.35rem;
+  font-size: 16.2pt;
   font-weight: 800;
 }
 
@@ -272,7 +272,7 @@ button {
 
 .options-panel h2 {
   margin: 0 0 8px;
-  font-size: 0.98rem;
+  font-size: 11.76pt;
   color: #b3b3b5;
   flex: 0 0 auto;
 }
@@ -314,7 +314,7 @@ button {
 
 .option-label,
 .option-value {
-  font-size: 0.9rem;
+  font-size: 10.8pt;
 }
 
 .option-label-row {
@@ -379,7 +379,7 @@ button {
   border-radius: 10px;
   background: transparent;
   color: #d9d9da;
-  font-size: 1.3rem;
+  font-size: 15.6pt;
   line-height: 1;
   cursor: pointer;
 }
@@ -399,7 +399,7 @@ button {
 
 .chevron {
   color: #8c8c8e;
-  font-size: 2rem;
+  font-size: 24pt;
   line-height: 0.7;
 }
 
@@ -419,7 +419,7 @@ button {
   display: block;
   margin-bottom: 2px;
   color: #9f9fa1;
-  font-size: 0.76rem;
+  font-size: 9.12pt;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -445,7 +445,7 @@ button {
 
 .metrics-card strong {
   display: block;
-  font-size: 0.9rem;
+  font-size: 10.8pt;
   line-height: 1.1;
   word-break: break-word;
 }
@@ -522,14 +522,14 @@ button {
 }
 
 .symbol-row-value {
-  font-size: 1.35rem;
+  font-size: 16.2pt;
   line-height: 1.1;
   font-family: "SF Mono", "Menlo", monospace;
 }
 
 .symbol-row-state {
   color: #a8a8ab;
-  font-size: 0.82rem;
+  font-size: 9.84pt;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -561,7 +561,7 @@ button {
   background: #2f2f31;
   border: 1px solid rgba(255, 255, 255, 0.05);
   color: #d4d4d6;
-  font-size: 0.9rem;
+  font-size: 10.8pt;
 }
 
 .info-panel p {
@@ -630,21 +630,21 @@ button {
 .history-kicker {
   margin: 0 0 6px;
   color: #a8a8ab;
-  font-size: 0.75rem;
+  font-size: 9pt;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
 .history-heading h2 {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 18pt;
   line-height: 1;
 }
 
 .history-subtitle {
   margin: 8px 0 0;
   color: #b7b7ba;
-  font-size: 0.86rem;
+  font-size: 10.32pt;
   line-height: 1.4;
   display: flex;
   flex-wrap: wrap;
@@ -706,7 +706,7 @@ button {
 
 .history-value {
   font-family: "SF Mono", "Menlo", monospace;
-  font-size: 0.92rem;
+  font-size: 11.04pt;
   color: #f0f0f1;
   word-break: break-word;
   user-select: text;
@@ -716,7 +716,7 @@ button {
 .history-meta {
   margin-top: 4px;
   color: #a6a6a8;
-  font-size: 0.82rem;
+  font-size: 9.84pt;
 }
 
 .readable-result {
@@ -740,7 +740,7 @@ button {
   padding: 12px 14px;
   background: #141414;
   color: #f3f3f3;
-  font: 400 1.375rem / 1.55 "SF Mono", Menlo, Consolas, monospace;
+  font: 400 16.5pt / 1.55 "SF Mono", Menlo, Consolas, monospace;
   font-variant-ligatures: none;
   letter-spacing: 0.04em;
   white-space: pre-wrap;
@@ -761,7 +761,7 @@ button {
 }
 
 .result-card-wide .result-meta {
-  font-size: 0.875rem;
+  font-size: 10.5pt;
   letter-spacing: normal;
 }
 
@@ -780,7 +780,7 @@ button {
   min-height: 44px;
   padding: 8px 14px;
   color: #a9cfff;
-  font-size: 1rem;
+  font-size: 12pt;
   font-weight: 600;
 }
 
@@ -836,7 +836,7 @@ button {
     min-height: 68px;
     display: flex;
     align-items: center;
-    font-size: clamp(1.75rem, 7vw, 2.2rem);
+    font-size: clamp(21pt, 7vw, 26.4pt);
     font-weight: 700;
   }
 
@@ -855,11 +855,11 @@ button {
   }
 
   .symbol-row-value {
-    font-size: 1.1rem;
+    font-size: 13.2pt;
   }
 
   .symbol-row-state {
-    font-size: 0.74rem;
+    font-size: 8.88pt;
   }
 }
 

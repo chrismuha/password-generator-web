@@ -198,7 +198,7 @@ function resetGenerator() {
   border-radius: 8px;
   background: #1d222b;
   color: #fff;
-  font-size: 1.125rem;
+  font-size: 13.5pt;
 }
 
 .generator-choice-indicator {
@@ -207,7 +207,7 @@ function resetGenerator() {
   margin-left: auto;
   border: 1px solid #818c9e;
   border-radius: 6px;
-  font-size: 0.9rem;
+  font-size: 10.8pt;
 }
 
 .generator-choice-indicator i {
@@ -277,7 +277,7 @@ input:checked ~ .generator-choice-indicator i {
 }
 
 .reset-button .bi {
-  font-size: 1.2rem;
+  font-size: 14.4pt;
   line-height: 1;
 }
 </style>

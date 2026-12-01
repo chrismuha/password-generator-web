@@ -105,8 +105,8 @@ defineExpose({ open: () => dialog.value.showModal() });
 .release-notes h2,
 .release-notes h3,
 .release-notes h4 { margin: 0 0 8px; }
-.release-notes h3 { font-size: 1.05rem; }
-.release-notes h4 { font-size: .95rem; }
+.release-notes h3 { font-size: 12.6pt; }
+.release-notes h4 { font-size: 11.4pt; }
 .release-notes p,
 .release-notes ul { margin: 0; color: var(--notes-muted); line-height: 1.5; }
 .release-notes ul { padding-inline-start: 20px; }
