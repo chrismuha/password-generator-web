@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
-    "vite": "^8.3.5"
+    "vite": "^8.4.2"
   },
   "type": "module",
   "license": "MIT",
