@@ -11,6 +11,11 @@
 - Removed hover color changes from the generator, User Guide, and Help.
 - Uses a muted navy selection color with soft text and a white checkbox with a black checkmark.
 
+### Development previews
+
+- Added an Open in Electron preview action that carries the active website, device size, rotation, and cutout into the desktop simulator.
+- Kept external pages in responsive preview tabs, preserved typed addresses during page loads, and matched Open in Browser and Electron actions to the toolbar with one brief external-link requirement.
+
 ### Generation
 
 - Added a prompt to choose Password or Passphrase before showing its Generate button.
