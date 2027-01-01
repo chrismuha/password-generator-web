@@ -4,11 +4,13 @@
 
 ### Accessibility
 
+
 - Keeps the heading and controls clear of phone display cutouts.
 - Keeps the Password and Passphrase boxes the same width when switching modes.
 - Keeps the Password Generator heading on one line on narrow screens.
 - Redesigned password and passphrase results on desktop-sized screens with high-contrast text, wrapping for long values, and keyboard selection.
 - Removed hover color changes from the generator, User Guide, and Help.
+- Standardized keyboard focus with a white inset indicator, dark contrast backing, visible custom-control frames, and operating-system high-contrast colors.
 - Uses a muted navy selection color with soft text and a white checkbox with a black checkmark.
 
 ### Development previews
